@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ultralytics YOLO
+runs/
+/yolo26n.pt
+/yolo26s.pt
